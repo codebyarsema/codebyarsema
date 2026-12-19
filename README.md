@@ -36,6 +36,19 @@ I'm a Computer Science student passionate about building practical software solu
 
 - GitHub: https://github.com/codebyarsema
 - Portfolio: Coming soon
+  
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=&show_icons=codebyarsematrue&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=codebyarsema&layout=compact&theme=tokyonight)
+
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=codebyarsema&theme=tokyonight)
+
 
 ---
 
