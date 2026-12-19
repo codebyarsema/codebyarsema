@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**codebyarsema/codebyarsema** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Arsema 👋
 
-Here are some ideas to get you started:
+### Computer Science Student | Aspiring Frontend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student passionate about building practical software solutions, learning new technologies, and improving my development skills.
+
+- 🎓 Studying Computer Science at St. Mary's University
+- 💻 Interested in Frontend Web Development
+- 🗄️ Learning SQL and Database Management
+- 📱 Exploring Mobile Application Development with Kotlin
+- 🤖 Interested in Artificial Intelligence
+- 🌱 Continuously learning and building projects
+
+### 🛠️ Technologies & Tools
+
+- HTML5
+- CSS3
+- JavaScript
+- PHP
+- MySQL
+- Kotlin
+- Python
+- Git & GitHub
+
+### 🚀 Featured Projects
+
+- **BloodLink** – Blood Donor Registration and Management System.
+- **SMU HRLink** – Web-Based Human Resource Service Management System.
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/codebyarsema
+- Portfolio: Coming soon
+
+---
+
+⭐ Thanks for visiting my profile!
