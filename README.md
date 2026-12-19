@@ -60,10 +60,16 @@ I'm a Computer Science student passionate about building practical software solu
 - **BloodLink** – Blood Donor Registration and Management System.
 - **SMU HRLink** – Web-Based Human Resource Service Management System.
 
-### 📫 Connect With Me
 
-- GitHub: https://github.com/codebyarsema
-- Portfolio: Coming soon
+  
+## 🤝 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codebyarsema)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR-LINKEDIN-URL)
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arsemademoze1@gmail.com)
+
   
 ## 📊 GitHub Statistics
 
